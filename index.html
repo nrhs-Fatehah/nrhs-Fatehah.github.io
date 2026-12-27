@@ -1,44 +1,94 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My SCST1133 E-Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My ePortfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 16px;
+    font: 17px/1.6 Nunito, sans-serif; color: #3b2a3f;
+    background-color: #fbe4ee;
+    background-image:
+      linear-gradient(90deg, rgba(236,112,160,.22) 50%, transparent 50%),
+      linear-gradient(rgba(236,112,160,.22) 50%, transparent 50%);
+    background-size: 48px 48px;
+  }
+  .wrap { max-width: 760px; margin: auto; }
+  h1, h2, h3, button { font-family: Fredoka, sans-serif; }
+  h1, h2, h3 { line-height: 1.2; margin: 0 0 8px; }
+  header {
+    background: #fff; border: 3px solid #3b2a3f; border-radius: 24px;
+    padding: 24px; margin-bottom: 32px; box-shadow: 6px 6px 0 #e5649a;
+  }
+  h1 { font-size: 2.4rem; }
+  header p { margin: 0; }
+  nav { display: flex; flex-wrap: wrap; gap: 4px; padding-left: 16px; }
+  button {
+    font-size: 1rem; font-weight: 600; color: #3b2a3f; cursor: pointer;
+    border: 3px solid #3b2a3f; border-bottom: 0;
+    border-radius: 16px 16px 0 0; padding: 8px 18px;
+  }
+  .t1 { background: #ffb3d1; }
+  .t2 { background: #b8dcff; }
+  .t3 { background: #c5eecb; }
+  button[aria-selected="true"] { padding-bottom: 16px; margin-top: -8px; }
+  nav { align-items: flex-end; }
+  section {
+    background: #fffdf8; border: 3px solid #3b2a3f; border-radius: 20px;
+    padding: 28px; margin-bottom: 20px;
+  }
+  .js section { display: none; }
+  .js section.on { display: block; }
+  img { max-width: 100%; border-radius: 12px; border: 2px solid #3b2a3f; }
+</style>
 </head>
 <body>
+<div class="wrap">
   <header>
+    <!-- TUKAR: nama awak -->
     <h1>Your Name</h1>
     <p>SCST1133 Data Engineering Ecosystem</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">Selected Work</a>
-      <a href="#reflection">Reflection</a>
-    </nav>
   </header>
 
+  <nav role="tablist">
+    <button class="t1" role="tab" data-tab="about" aria-selected="true">About</button>
+    <button class="t2" role="tab" data-tab="work" aria-selected="false">Selected Work</button>
+    <button class="t3" role="tab" data-tab="reflection" aria-selected="false">Reflection</button>
+  </nav>
+
   <main>
-    <section id="about">
+    <section id="about" class="on">
       <h2>Professional Profile</h2>
+      <!-- TUKAR: pengenalan diri -->
       <p>Write a short professional introduction here.</p>
     </section>
 
     <section id="work">
       <h2>Selected Work</h2>
-      <article>
-        <h3>Design Thinking and Figma</h3>
-        <img src="images/project-screenshot.png"
-             alt="Screenshot of my Figma prototype">
-        <p>Explain the artifact and your contribution.</p>
-      </article>
+      <h3>Design Thinking and Figma</h3>
+      <!-- TUKAR: nama fail gambar -->
+      <img src="figma.png" alt="Screenshot of my Figma prototype">
+      <p>Explain the artifact and your contribution.</p>
     </section>
 
     <section id="reflection">
-      <h2>Course Reflection</h2>
-      <p>Explain what you learned and what you would improve.</p>
+      <h2>Reflection</h2>
+      <!-- TUKAR: refleksi awak -->
+      <p>Write what you learned here.</p>
     </section>
   </main>
-
-  <footer><p>© 2026 Your Name</p></footer>
+</div>
+<script>
+  document.documentElement.classList.add('js');
+  const tabs = document.querySelectorAll('[data-tab]');
+  tabs.forEach(tab => tab.addEventListener('click', () => {
+    tabs.forEach(t => t.setAttribute('aria-selected', t === tab));
+    document.querySelectorAll('section').forEach(s =>
+      s.classList.toggle('on', s.id === tab.dataset.tab));
+  }));
+</script>
 </body>
 </html>
