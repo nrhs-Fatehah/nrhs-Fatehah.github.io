@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My ePortfolio</title>
+<title>Nurhanis Fatehah | ePortfolio</title>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
 <style>
   * { box-sizing: border-box; }
@@ -43,43 +43,224 @@
   .js section { display: none; }
   .js section.on { display: block; }
   img { max-width: 100%; border-radius: 12px; border: 2px solid #3b2a3f; }
+  h3 { margin-top: 20px; }
+  h4 { margin: 14px 0 0; }
+  p { margin: 4px 0 8px; }
+  .todo { border: 2px dashed #e5649a; border-radius: 10px; padding: 6px 12px; }
+  .photo { width: 160px; height: 160px; object-fit: cover; border-radius: 50%; }
+  details { border: 3px solid #3b2a3f; border-radius: 14px; padding: 12px 16px; margin-top: 14px; }
+  summary { font: 600 1.15rem Fredoka, sans-serif; cursor: pointer; }
+  html { scroll-behavior: smooth; color-scheme: dark; }
+  body { padding: 0; color: #f6e9f2; background: #1b0f24; background-image: radial-gradient(rgba(255,143,190,.18) 1.5px, transparent 1.5px); background-size: 28px 28px; }
+  .wrap { max-width: 860px; padding: 0 16px 48px; }
+  .top { position: sticky; top: 0; z-index: 5; background: #1b0f24; border-bottom: 2px solid #ff8fbe; }
+  nav { max-width: 860px; margin: auto; padding: 10px 16px; gap: 8px; align-items: center; }
+  nav button, button[aria-selected="true"] { background: transparent; color: #f6e9f2; border: 2px solid transparent; border-radius: 99px; margin: 0; padding: 4px 14px; }
+  button[aria-selected="true"] { background: #ff8fbe; color: #1b0f24; }
+  header { min-height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; background: none; border: 0; box-shadow: none; padding: 32px 0; margin: 0; }
+  h1 { font-size: clamp(2.6rem, 9vw, 5rem); color: #ff8fbe; margin-bottom: 16px; }
+  .flow { display: flex; flex-wrap: wrap; margin: 28px 0; padding: 0; list-style: none; gap: 28px; }
+  .flow li { position: relative; border: 2px solid #8ff0c8; border-radius: 12px; padding: 8px 16px; background: #27172f; }
+  .flow li + li::before { content: ""; position: absolute; right: 100%; top: 50%; width: 28px; border-top: 2px dashed #8ff0c8; }
+  .flow b { display: block; font: 600 1.2rem Fredoka, sans-serif; }
+  .go { font: 600 1.1rem Fredoka, sans-serif; background: #8ff0c8; color: #1b0f24; border: 0; border-radius: 99px; padding: 12px 26px; }
+  section, details { background: #27172f; border-color: #6d4a7c; scroll-margin-top: 90px; }
+  .todo { border-color: #ff8fbe; }
+  a { color: #8ff0c8; }
+  img { border-color: #6d4a7c; }
+  :focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
+<div class="top"><nav role="tablist">
+<button class="t1" role="tab" data-tab="profile" aria-selected="true">Profile</button>
+<button class="t2" role="tab" data-tab="journey" aria-selected="false">Learning journey</button>
+<button class="t3" role="tab" data-tab="work" aria-selected="false">Selected work</button>
+<button class="t1" role="tab" data-tab="summary" aria-selected="false">Course summary</button>
+<button class="t2" role="tab" data-tab="sources" aria-selected="false">Sources</button>
+</nav></div>
 <div class="wrap">
   <header>
-    <!-- TUKAR: nama awak -->
-    <h1>Your Name</h1>
+    <h1>Nurhanis Fatehah<br>Bt Mohd Subri</h1>
     <p>SCST1133 Data Engineering Ecosystem</p>
+    <ul class="flow">
+      <li><b>SCST1133</b>Course</li>
+      <li><b>2</b>Section</li>
+      <li><b>Dr Aryati</b>Lecturer</li>
+    </ul>
+    <button class="go" type="button">Explore my work</button>
   </header>
 
-  <nav role="tablist">
-    <button class="t1" role="tab" data-tab="about" aria-selected="true">About</button>
-    <button class="t2" role="tab" data-tab="work" aria-selected="false">Selected Work</button>
-    <button class="t3" role="tab" data-tab="reflection" aria-selected="false">Reflection</button>
-  </nav>
+  
 
   <main>
-    <section id="about" class="on">
-      <h2>Professional Profile</h2>
-      <!-- TUKAR: pengenalan diri -->
-      <p>Write a short professional introduction here.</p>
-    </section>
+<section id="profile" class="on">
+<h2>Professional profile</h2>
+<!-- TUKAR: gambar, headline, ringkasan -->
+<img class="photo" src="profile.jpg" alt="My profile photo">
+<p class="todo">Your professional headline</p><p class="todo">A short summary about you.</p><h3>Programme and education</h3>
+<p class="todo">Your programme and previous studies.</p>
+<h3>Position or role</h3>
+<p class="todo">For example, a club or class role.</p>
+<h3>Technical skills</h3>
+<p class="todo">List your skills.</p>
+<h3>Interests</h3>
+<p class="todo">List your interests.</p>
+<h3>Courses, certificates, workshops and badges</h3>
+<p class="todo">Recommended: add any you have.</p>
+<h3>Awards, projects, volunteering and leadership</h3>
+<p class="todo">Additional: add any you have.</p>
+<h3>Links</h3>
+<p><a href="https://github.com/nrhs-fatehah">GitHub</a></p>
+</section>
+<section id="journey">
+<h2>Learning journey</h2>
+<p class="todo">Describe how your understanding of data engineering grew, from the start of SCST1133 until now.</p>
+</section>
+<section id="work">
+<h2>Selected work</h2>
+<details open>
+<summary>Design Thinking and Figma</summary>
+<!-- TUKAR: nama fail gambar -->
+<img src="figma.png" alt="Evidence for Design Thinking and Figma">
+<h4>Problem</h4>
+<p class="todo">What problem did you solve?</p>
+<h4>Idea</h4>
+<p class="todo">Describe your solution.</p>
+<h4>Prototype</h4>
+<p class="todo"><a href="#">Figma prototype link</a></p>
+<h4>My contribution</h4>
+<p class="todo">What did you do?</p>
+<h3>Reflection</h3>
+<h4>What I created, contributed and learned</h4>
+<p class="todo">Write your summary.</p>
+<h4>Data engineering concept, tool or practice</h4>
+<p class="todo">Name it and explain how it applies.</p>
+<h4>A challenge, decision or limitation</h4>
+<p class="todo">Describe one that mattered.</p>
+<h4>Course learning outcome (CLO)</h4>
+<p class="todo">State the CLO number and why this work meets it.</p>
+<h4>Next step</h4>
+<p class="todo">Suggest one specific improvement.</p>
+</details>
+<details>
+<summary>Industry Talk</summary>
+<!-- TUKAR: nama fail gambar -->
+<img src="talk.png" alt="Evidence for Industry Talk">
+<h4>Notes or report</h4>
+<p class="todo">Add the talk title, speaker and your notes. Use the poster as the image.</p>
+<h4>Key lessons</h4>
+<p class="todo">What did you learn?</p>
+<h4>Link to data engineering practice</h4>
+<p class="todo">How does it apply?</p>
+<h3>Reflection</h3>
+<h4>What I created, contributed and learned</h4>
+<p class="todo">Write your summary.</p>
+<h4>Data engineering concept, tool or practice</h4>
+<p class="todo">Name it and explain how it applies.</p>
+<h4>A challenge, decision or limitation</h4>
+<p class="todo">Describe one that mattered.</p>
+<h4>Course learning outcome (CLO)</h4>
+<p class="todo">State the CLO number and why this work meets it.</p>
+<h4>Next step</h4>
+<p class="todo">Suggest one specific improvement.</p>
+</details>
+<details>
+<summary>Industry Visit</summary>
+<!-- TUKAR: nama fail gambar -->
+<img src="visit.png" alt="Evidence for Industry Visit">
+<h4>Observations</h4>
+<p class="todo">What did you see? Use approved photos only.</p>
+<h4>Report</h4>
+<p class="todo">Summarise or link your report.</p>
+<h4>Professional lessons</h4>
+<p class="todo">What did you learn about the workplace?</p>
+<h3>Reflection</h3>
+<h4>What I created, contributed and learned</h4>
+<p class="todo">Write your summary.</p>
+<h4>Data engineering concept, tool or practice</h4>
+<p class="todo">Name it and explain how it applies.</p>
+<h4>A challenge, decision or limitation</h4>
+<p class="todo">Describe one that mattered.</p>
+<h4>Course learning outcome (CLO)</h4>
+<p class="todo">State the CLO number and why this work meets it.</p>
+<h4>Next step</h4>
+<p class="todo">Suggest one specific improvement.</p>
+</details>
+<details>
+<summary>Data Engineering Lifecycle Video</summary>
+<!-- TUKAR: nama fail gambar -->
+<img src="lifecycle.png" alt="Evidence for Data Engineering Lifecycle Video">
+<h4>Video</h4>
+<p class="todo"><a href="#">Video link</a></p>
+<h4>About the video</h4>
+<p class="todo">Topic and your role.</p>
+<h3>Reflection</h3>
+<h4>What I created, contributed and learned</h4>
+<p class="todo">Write your summary.</p>
+<h4>Data engineering concept, tool or practice</h4>
+<p class="todo">Name it and explain how it applies.</p>
+<h4>A challenge, decision or limitation</h4>
+<p class="todo">Describe one that mattered.</p>
+<h4>Course learning outcome (CLO)</h4>
+<p class="todo">State the CLO number and why this work meets it.</p>
+<h4>Next step</h4>
+<p class="todo">Suggest one specific improvement.</p>
+</details>
+<details>
+<summary>Data acquisition work</summary>
+<!-- TUKAR: nama fail gambar -->
+<img src="data.png" alt="Evidence for Data acquisition work">
+<h4>Dataset</h4>
+<p class="todo">Name and source.</p>
+<h4>Collection method and tools</h4>
+<p class="todo">How did you collect it?</p>
+<h4>Data quality</h4>
+<p class="todo">What did you check or fix?</p>
+<h4>Output</h4>
+<p class="todo">What was produced?</p>
+<h3>Reflection</h3>
+<h4>What I created, contributed and learned</h4>
+<p class="todo">Write your summary.</p>
+<h4>Data engineering concept, tool or practice</h4>
+<p class="todo">Name it and explain how it applies.</p>
+<h4>A challenge, decision or limitation</h4>
+<p class="todo">Describe one that mattered.</p>
+<h4>Course learning outcome (CLO)</h4>
+<p class="todo">State the CLO number and why this work meets it.</p>
+<h4>Next step</h4>
+<p class="todo">Suggest one specific improvement.</p>
+</details>
+<details>
+<summary>Presentation and other activities</summary>
+<!-- TUKAR: nama fail gambar -->
+<img src="other.png" alt="Evidence for Presentation and other activities">
+<h4>Slides, demonstration or result</h4>
+<p class="todo"><a href="#">Link</a></p>
+<h3>Reflection</h3>
+<h4>What I created, contributed and learned</h4>
+<p class="todo">Write your summary.</p>
+<h4>Data engineering concept, tool or practice</h4>
+<p class="todo">Name it and explain how it applies.</p>
+<h4>A challenge, decision or limitation</h4>
+<p class="todo">Describe one that mattered.</p>
+<h4>Course learning outcome (CLO)</h4>
+<p class="todo">State the CLO number and why this work meets it.</p>
+<h4>Next step</h4>
+<p class="todo">Suggest one specific improvement.</p>
+</details>
 
-    <section id="work">
-      <h2>Selected Work</h2>
-      <h3>Design Thinking and Figma</h3>
-      <!-- TUKAR: nama fail gambar -->
-      <img src="figma.png" alt="Screenshot of my Figma prototype">
-      <p>Explain the artifact and your contribution.</p>
-    </section>
-
-    <section id="reflection">
-      <h2>Reflection</h2>
-      <!-- TUKAR: refleksi awak -->
-      <p>Write what you learned here.</p>
-    </section>
-  </main>
+</section>
+<section id="summary">
+<h2>Course learning summary</h2>
+<p class="todo">Summarise what you learned for each CLO and which work shows it.</p>
+</section>
+<section id="sources">
+<h2>Sources and acknowledgements</h2>
+<p class="todo">List references, image sources, tools (including AI help, if your course asks) and people who helped.</p>
+</section>
+</main>
 </div>
 <script>
   document.documentElement.classList.add('js');
@@ -89,6 +270,11 @@
     document.querySelectorAll('section').forEach(s =>
       s.classList.toggle('on', s.id === tab.dataset.tab));
   }));
+  const show = () => document.querySelector('main').scrollIntoView();
+  tabs.forEach(t => t.addEventListener('click', show));
+  document.querySelector('.go').addEventListener('click', () =>
+    document.querySelector('[data-tab="work"]').click());
+  document.querySelector('main').style.scrollMarginTop = '90px';
 </script>
 </body>
 </html>
